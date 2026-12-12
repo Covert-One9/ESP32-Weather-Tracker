@@ -7,14 +7,6 @@ Description: A display run from an ESP 32 that displays weather information once
 created_at: 2026-12-11
 
 total_time: 
-
-
----
-title: "ESP32 weather display"
-github: "https://github.com/Covert-One9/ESP32-Weather-Tracker.git"
-description: "A display run from an ESP 32 that displays weather information once a day. This is a quick and easy way to track how hot or cold it is going to be so you don't always have to check your phone because then you will get distracted by scrolling reels or tik tok"
-created_at: "2026-12-11"
-total_time: "48m"
 ---
 
 # December 12, 2026: Begin Planning
