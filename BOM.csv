@@ -1,0 +1,6 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+ESP32,Part,1,10.00,10.00,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32UE/12091813,Digikey,Already own,
+UNIT LiPo Battery Charger with Boost I2C,Part,1,5.00,5.00,https://www.tindie.com/products/unitelectronics/unit-lipo-battery-charger-with-boost-i2c/,Tindie,Grant,
+TPS62827 3.3V Buck Converter Breakout,Part,1,6.95,6.95,https://www.adafruit.com/product/4920?srsltid=AY6E9625Ce_xSkHIjfoceBxXqqCrAlqPL0enfads7S-sf9c5d_lEQQHc,Adafruit,Grant,
+Total,,,,21.95,,,,
+Grant total,,,,11.95,,,,
