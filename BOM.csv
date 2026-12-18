@@ -1,0 +1,8 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+ESP32,Part,1,10.00,10.00,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32UE/12091813,Digikey,Already own,
+MAX17048,Part,1,5.95,5.95,https://www.adafruit.com/product/5580?srsltid=AY6E960LSCkp7EUv6x1IkzusthBtZvNUXw_xx0JiHCyk4bvdr-mPzbzu,Adafruit,Grant,
+AP2112K-3.3,Part,1,7.57,7.57,https://www.amazon.com/AP2112K-3-3-AP2112-TRG1-0-6A-SOT25/dp/B0HGBW7JK1/ref=sr_1_4?dib=eyJ2IjoiMSJ9.5hmy8QmOnqdI4E3QsEK4eko9fTUfOSAqLej9G6-m9hjXDGWvKe7wnvFbawAWMO5_YaQUyZ4U_O179UslPFAyko8PA2F8qzFyuA06sJSPPDrNLot08Kqu1u7ayORIR5PWok6iA6YDROpBH5O00Ax1fcu0TQWI2ROd05AvJ2cRO_wVfaIg-szYDdljxTTpLaFi2Wmfz79obmViCxZ5UpXlk4AkzGj-6wfvLvuWm-jyq5M.4jnw2JtFXzfSd3QWg7r6NNb1DAgQXvxPX4AfapcVj50&dib_tag=se&keywords=ap2112k-3.3&qid=1797554335&sr=8-4,Amazon,Grant,
+Waveshare 4.2 Inch E-Paper Display Module Kit,Part,1,35.99,35.99,https://www.amazon.com/dp/B074NR1SW2?lv=shuf&channelId=500&plpRedirect=mhFallback,Amazon,Grant,
+Lipo battery,Part,1,9.99,9.99,https://www.microcenter.com/product/454409/mcm-electronics-lithium-ion-polymer-battery-37v-1200mah,Micro center,Paying myself,
+Total,,,,69.50,,,,
+Grant total,,,,49.51,,,,
