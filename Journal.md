@@ -9,8 +9,7 @@ created_at: 2026-12-11
 total_time: 
 ---
 
-# December 12, 2026: Begin Planning
-<!-- fabricate:entry 6075 -->
+
 
 ## December 12, 2026: Begin Planning
 
