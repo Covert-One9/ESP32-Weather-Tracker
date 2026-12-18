@@ -9,10 +9,6 @@ created_at: 2026-12-11
 total_time: 
 ---
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 4551e4c81e2133b7e09952233e87ab0bacd38602
 
 ## December 12, 2026: Begin Planning
 
@@ -36,7 +32,6 @@ created_at: "2026-12-11"
 total_time: "4h 48m"
 ---
 
-# December 12, 2026: Begin Planning
 
 ## December 12, 2026: Begin Planning
 
