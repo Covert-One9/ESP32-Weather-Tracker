@@ -6,16 +6,17 @@ Description: A display run from an ESP 32 that displays weather information once
 
 created_at: 2026-12-11
 
-total_time: 
+total_time: "13h 48m"
 ---
 
+# December 12, 2026: Begin Planning
+<!-- fabricate:entry 6075 -->
 
 ## December 12, 2026: Begin Planning
 
 Today I started my planning for my project. I created my Github Repository then I got my notebook out and i drew up a materials lists, PCB design plan, and a CAD design for the actual case and finished project. I plan to then transfer the designs over to KICAD and FreeCad
 
 
-**Total time spent: 0.8h**
 
 
 
@@ -23,6 +24,21 @@ Today I started my planning for my project. I created my Github Repository then 
 
 **Total time spent: 48m**
 
+# December 18, 2026: I routed the footprints and generated the 3d PCB
+<!-- fabricate:entry 6859 -->
+
+## December 18, 2026: I routed the footprints and generated the 3d PCB
+
+I found all the footprints and applied them to the schematic and then I generated the PCB and the 3d view. This is my second time design a full circuit on KiCAD I hope I did this properly I am going to revisit the schematic and double check every connection before i send it off. I attached a few picture of my PCB
+
+![](https://fabricate.hackclub-assets.com/1932feda7e17c47f510a306d8777d113f393e0aadad58718d23f3dab655a0d1a/image-png/Screenshot%202026-12-18%20185022.png)
+![](https://fabricate.hackclub-assets.com/e902f13ea184f62f67ff9e344739eafa928bdfd91d380092973e9a9a499a58fe/image-png/Screenshot%202026-12-18%20185043.png)
+![](https://fabricate.hackclub-assets.com/b2fd68d42771ca88d81862879a05153e53613c1c4ce770165aa4fdf3d30670e7/image-png/Screenshot%202026-12-18%20185102.png)
+
+**Total time spent: 3h 48m**
+
+# December 18, 2026 (entry 2): Routed the PCB in KICAD
+<!-- fabricate:entry 6819 -->
 
 ## December 17, 2026: Routed the PCB in KiCAD 
 
@@ -36,12 +52,15 @@ Some things that i realized is that i have to add in two resistors, two capacito
 
 **Total time spent: 4h**
 
-## December 18, 2026: I routed the footprints and generated the 3d PCB
+# December 24, 2026: I designed the assembly CAD
+<!-- fabricate:entry 7674 -->
 
-I found all the footprints and applied them to the schematic and then I generated the PCB and the 3d view. This is my second time design a full circuit on KiCAD I hope I did this properly I am going to revisit the schematic and double check every connection before i send it off. I attached a few picture of my PCB
+I designed the case for the PCB and screen to sit in. I used FreeCAD for the first time. I usually use Fusion CAD but I really enjoyed the simplicity of FreeCAD and plan to continue to use it
 
-![](https://fabricate.hackclub-assets.com/1932feda7e17c47f510a306d8777d113f393e0aadad58718d23f3dab655a0d1a/image-png/Screenshot%202026-12-18%20185022.png)
-![](https://fabricate.hackclub-assets.com/e902f13ea184f62f67ff9e344739eafa928bdfd91d380092973e9a9a499a58fe/image-png/Screenshot%202026-12-18%20185043.png)
-![](https://fabricate.hackclub-assets.com/b2fd68d42771ca88d81862879a05153e53613c1c4ce770165aa4fdf3d30670e7/image-png/Screenshot%202026-12-18%20185102.png)
+The way it works is there is a box to hold the PCB and a little lid that will have the screen screwed in and the screen is then attached to the PCB
 
-**Total time spent: 3h 48m**
+![](https://fabricate.hackclub-assets.com/b18f311bbed5f2ebf4fcec9ddf6a19c087c8ae7837a00de7ed3eedcb0429f555/image-png/Screenshot%202026-12-24%20080310.png)
+![](https://fabricate.hackclub-assets.com/bb7aeeb9d0d6e3eceb88a79bb51d9f339170c23765509088d0c14c250d976aef/image-png/Screenshot%202026-12-24%20080331.png)
+
+**Total time spent: 5h 12m**
+
