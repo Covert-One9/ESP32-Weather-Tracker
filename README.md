@@ -4,7 +4,6 @@ A display run from an ESP 32 that displays weather information once a day. This 
 <img width="280" height="277" alt="Screenshot 2026-12-24 080310" src="https://github.com/user-attachments/assets/cb7cd22d-b04e-496b-a030-3a97617246a4" />
 <img width="627" height="532" alt="Screenshot 2026-12-18 185022" src="https://github.com/user-attachments/assets/bebdc9ea-efa2-4afb-b257-69525b52ae7a" />
 <img width="1006" height="716" alt="Screenshot 2026-12-18 185043" src="https://github.com/user-attachments/assets/5976ebff-f4d0-4f19-b9a5-34b4296f9f52" />
-
 # Features
 - ESP32
 - MAX17048
