@@ -64,3 +64,13 @@ The way it works is there is a box to hold the PCB and a little lid that will ha
 
 **Total time spent: 5h 12m**
 
+# December 26, 2026: I programed the firmware
+<!-- fabricate:entry 7988 -->
+
+Today I designed and programed the firmware for my project I coded in C++ so I researched how a E-ink display receives Code and I recreated a test file to print data to test the screen then I programed the actual firmware for the device. This is untested and also I did not check it with AI for debugging
+
+I also moved the headers on the PCB a little bit but that only changed the headers everything else is the same
+
+![](https://fabricate.hackclub-assets.com/849aef822cf40c9e762eb5e3c94743ae192bbbe54f84cc695942850edbd9d022/image-png/Screenshot%202026-12-26%20163742.png)
+
+**Total time spent: 2h**
